@@ -9,7 +9,9 @@
     - link-to-the-QR-code (save the pic at /.Github)
   - Scenarios:
     - Protocol: document the very concise steps on the first page, while keeping the details at the end. People can access the details by scanning the QR code on the paper to get the most updated info.
-  - Tools: [qrcode-monkey](https://www.qrcode-monkey.com/#url): a free website that you can generate a QR code easily.
+  - Tools: 
+    - [qrcode-monkey](https://www.qrcode-monkey.com/#url): a free website that you can generate a QR code easily.
+    - [free-logo-design](https://editor.freelogodesign.org): a free website that you can design a logo easily
 
 ### Github badge: provide important external links
 
