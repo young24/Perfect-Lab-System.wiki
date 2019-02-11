@@ -15,4 +15,4 @@ Currently, there are two workable implementations
 
 ### Limitations
 - May cause conflicts when editing the same files during the same time
-- 
+- Version control can be inefficient (manually)
