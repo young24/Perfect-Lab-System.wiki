@@ -24,3 +24,10 @@
     - Links to important/frequent links
   - Tools: [shields.io](https://shields.io/#/): a website that allows you to create static/dynamic badges without saving the badges in your repositories.
 
+### Gitter: Web-based chatting room for each project
+- [Gitter](https://gitter.im)
+  - Pros: use markdown to talk, and directly links to GitHub issues
+  - Cons: cannot upload photos
+- [Slack](https://slack.com/) 
+  - Pros: have integrations with GitHub, a great platform with extensibility
+  - Cons: blocked in China
