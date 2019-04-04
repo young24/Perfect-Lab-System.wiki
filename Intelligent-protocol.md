@@ -15,8 +15,7 @@ A sentence to describe the protocol. (optional)
 [![Website-to-create-QRcode](https://img.shields.io/badge/Create-QRcode-red.svg)](https://www.qrcode-monkey.com/#url)
 [![Other-link](https://img.shields.io/badge/other-link-orange.svg)]()
 
-<br />
-<br />
+----
 
 ## Main procedures
 - Step 1: Only list the most concise operational instruction here, leave the details at the details section
