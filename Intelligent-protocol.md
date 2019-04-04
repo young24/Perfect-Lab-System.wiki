@@ -7,7 +7,7 @@ TODO: update the following links with the relative path
 [<img src="https://github.com/young24/Perfect-Lab-System/blob/master/System/Images/QR-code-See-Details.svg" align="left" height="200">](https://github.com/young24/Perfect-Lab-System/wiki/Intelligent-protocol-sample/#detailsexplanations)
 
 <!-- Here goes internal links to headers, DO NOT DELETE -->
-[Main Procedures](#main-procedures) | [Details](#details) | [How to Print](#How-to-print-this-protocol)
+[Main Procedures](#main-procedures) | [Details](#detailsexplanations) | [Usage](#usage) | [How to Print](#How-to-print-this-protocol)
 # Protocol name
 A sentence to describe the protocol. (optional)
 <!-- Here goes external links to other files, DO NOT DELETE -->
