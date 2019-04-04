@@ -19,4 +19,4 @@ Currently, the lab has the following projects, feel free to talk to the people w
 
 
 ## Resources
-Find information about WIFI, printer, C.elegans/zebrafish, and more at [Lab's Wiki](link-to-lab-github-wiki)
+Find information about WIFI, printer, animals, and more at [Lab's Wiki](link-to-lab-github-wiki)
