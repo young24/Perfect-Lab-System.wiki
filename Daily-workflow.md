@@ -1,4 +1,4 @@
-![Diagram-for-daily-workflow](./../blob/master/System/Images/Daily-workflow.jpg)
+![Diagram-for-daily-workflow](https://github.com/young24/Perfect-Lab-System/blob/master/System/Images/Daily-workflow.jpg)
 Welcome to the page of Daily Workflow.
 
 David Allen, the author of _Getting things done (GTD)_ which is the Bible of time management, first put forward his five steps workflow:
