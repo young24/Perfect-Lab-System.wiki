@@ -257,6 +257,8 @@ Use your browser to check GitHub is the recommended solution. However, there are
 - For Android: [OpenHub](https://github.com/ThirtyDegreesRay/OpenHub) and [FastHub](https://github.com/k0shk0sh/FastHub)
 - For IOS: [CodeHub](https://github.com/CodeHubApp/CodeHub) and Hubhub which focuses on issues and pull quests.
 
+If you want to upload a picture/file directly from your mobile browser, you can click on the bottom bar (Where reads "Attach files by dragging & dropping, selecting or pasting them.") of the comment window.
+
 ## Searching function in GitHub
 You can use advanced search order in GitHub just like in google.Some useful order:
 - `org:`:limit search range,like `org:ORGANIZATION-NAME`, replace `ORGANIZATION-NAME` with your GitHub organization name.
