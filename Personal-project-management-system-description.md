@@ -1,6 +1,6 @@
-# Externalize my system for projects
+## Externalize my system for projects
 
-Each project is the basic unit. Project is defined a long-term, multiple step goal to achieve, but sometimes a project can be degraded to a task.
+Each project is the basic unit. Project is defined as a long-term, multiple-step goal to achieve, but sometimes a project can be degraded to a task (short-term, single-step action).
 
 Q: what is the visual representation of a project?
 A: A GitHub project repo
@@ -16,12 +16,12 @@ knowledge: (pure information, no action)
   - Model: circuit model, conceptual models, how to visualize those models, how to draw those models quickly
 
 tasks: (actions, actionable, operational)
-  - Note down in Trello, but no connection with the GitHub project repo (do i need the connection? why?)
+  - Note down in Trello, but no connection with the GitHub project repo (do I need the connection? why?)
     - Yes, I need a clear plan about what to do and the underlying logic than the protocol itself
     - Create a wiki page for the general plan (big picture)
   - Sort in chronological order, and with one priority column
-  - the notification system is not optimal, it would be better if the system can recognize the data/time for semaniar automatically; also, for some time-sensitive tasks, remind me with mobile notifications (stronger, like the alarm)
-  - the calendar does not create cards automatically for repitive tasks
+  - the notification system is not optimal, it would be better if the system can recognize the data/time for seminar automatically; also, for some time-sensitive tasks, remind me with mobile notifications (stronger, like the alarm)
+  - the calendar does not create cards automatically for repetitive tasks
   - merge some highly similar tasks into one
 
 
