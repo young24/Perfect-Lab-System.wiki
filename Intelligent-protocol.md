@@ -29,8 +29,8 @@ A sentence to describe the protocol. (optional)
 - The details can go as long as you want
 - You can also link the details with corresponding steps in the main section
 
-## Usage
-- Since this a template, you can copy the entire page to your editor
+## How to use
+- Since this is a template, you can copy the entire page to your editor
 - Then update each part with new content
 - Create your QRcode from the link of that badge. Or drop the QR code if not necessary.
 - Create badges for external links
