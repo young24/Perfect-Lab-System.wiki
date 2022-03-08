@@ -4,7 +4,7 @@ TODO: update the following links with the relative path
 
 <!-- A partition line, DO NOT DELETE -->
 ---
-[<img src="https://github.com/young24/Perfect-Lab-System/blob/master/System/Images/QR-code-See-Details.svg" align="left" height="200">](https://github.com/young24/Perfect-Lab-System/wiki/Intelligent-protocol/#detailsexplanations)
+[<img src="https://github.com/young24/Perfect-Lab-System/blob/master/System/Images/QR-code-See-Details.svg" align="left" height="200">](https://github.com/young24/Perfect-Lab-System/wiki/Intelligent-protocol)
 
 <!-- Here goes internal links to headers, DO NOT DELETE -->
 [Main Procedures](#main-procedures) | [Details](#detailsexplanations) | [Usage](#usage) | [How to Print](#How-to-print-this-protocol)
